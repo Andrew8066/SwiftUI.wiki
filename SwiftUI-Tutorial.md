@@ -48,6 +48,18 @@ Here is the main body of the "add" screen in the AddView Swift file for when you
 ![image](https://user-images.githubusercontent.com/60676890/234771568-7f768578-937d-4bc0-8f2f-9b4b00fa563b.png)
 
 
+**Conclusion**
+
+This tutorial is a great start to learning a basic setup for a checklist application in Xcode using SwiftUI. While this might not be the exact path others use, it can be very organized compared to similar methods. This checklist application is pretty flexible in a way that you can continue adding many unique features in the future as this is just a basic idea. For example you could add dates and times and turn it into a reminder or alert app without having to start from scratch.
+
+**See Also**
+
+https://developer.apple.com/tutorials/swiftui
+
+https://www.hackingwithswift.com/quick-start/swiftui
+
+https://www.hackingwithswift.com/books/ios-swiftui/introducing-mvvm-into-your-swiftui-project
+
 
 
 
